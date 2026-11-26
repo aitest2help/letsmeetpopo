@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <style>html{color-scheme:light} body{margin:0} img{max-width:100%} [hidden]{display:none!important}</style>
-<title>With Popo Letter</title>
+<title>Bersama Popo — Kenali pekerjaan dan kehidupan di sini</title>
+<meta name="description" content="Kenali Popo, pekerjaan perawatan sehari-hari, waktu istirahat, dan dukungan keluarga. Bangun hubungan dengan Popo dengan cara Anda sendiri.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="google" content="notranslate">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
-/* Layout: one calm reading column, a letter from Lis as the opening moment, then chapters that build the job like a story. */
+/* Layout: one calm reading column; meet Popo first, then hear a helper's experience and picture your own place here. */
 :root{
   --bg:#F3F3EA; --surface:#FBFBF5; --ink:#1E2A23; --muted:#56655B;
   --pandan:#2E6A48; --pandan-soft:#DCE7D3; --ginger:#B8652A; --ginger-ink:#8F4A18; --ginger-soft:#F5E2CC;
@@ -51,10 +52,10 @@ h1 .soft{color:var(--pandan); display:block}
 .lede{margin:0; color:var(--ink)}
 .lede strong, .para strong{font-weight:600}
 
-/* letter from Lis */
-.letter{position:relative; margin:28px 0 12px; background:var(--surface); border:1px solid var(--line); border-radius:6px 22px 22px 22px; padding:34px 22px 22px}
-.letter::before{content:"\201C"; position:absolute; top:-30px; left:14px; font:700 92px/1 var(--display); color:var(--ginger)}
-.letter blockquote{margin:0; font-size:19px; line-height:1.7}
+/* testimony supports the story without dominating the invitation */
+.letter{position:relative; margin:24px 0 12px; background:var(--surface); border:1px solid var(--line); border-radius:6px 22px 22px 22px; padding:24px 18px 18px}
+.letter::before{content:"\201C"; position:absolute; top:-18px; left:14px; font:700 64px/1 var(--display); color:var(--ginger); pointer-events:none}
+.letter blockquote{margin:0; font-size:17px; line-height:1.65}
 .letter .sig{display:flex; align-items:center; gap:10px; margin-top:16px; font-weight:600}
 .letter .sig::before{content:""; width:28px; height:2px; background:var(--ginger)}
 .letter .orig{margin-top:18px; padding-top:14px; border-top:1px dashed var(--line); font-size:15px; color:var(--muted)}
@@ -101,6 +102,12 @@ footer p{margin:0 0 6px}
 @media (prefers-reduced-motion: no-preference){ .listen, .lang button{transition:background .2s, color .2s} }
 
 .hero-photo{margin:4px 0 22px} .ch-photo{margin:22px 0 4px} .hero-photo img{display:block; width:100%; height:auto; max-width:100%; border-radius:6px 22px 22px 22px} .hero-photo figcaption{font-size:14px; color:var(--muted); margin-top:8px}
+.testimonial-photo{max-width:320px; margin:20px auto}
+.quote-more{margin-top:18px; border-top:1px solid var(--line)}
+.quote-more summary{min-height:48px; padding:12px 0; cursor:pointer; color:var(--muted); font-size:16px; overflow-wrap:anywhere}
+.quote-more summary:focus-visible{outline:3px solid var(--ginger); outline-offset:2px}
+.quote-more .listen{margin:12px 0}
+.hero .listen{margin-top:18px}
 </style>
 
 </head>
@@ -115,7 +122,8 @@ footer p{margin:0 0 6px}
   </div>
 </header>
 
-<main id="page"></main>
+<main id="page"><div class="wrap hero"><p class="eyebrow">Lowongan perawat lansia · Hong Kong</p><h1>Menemani Popo.<span class="soft">Dengan dukungan kami.</span></h1><p class="lede">Kenali ibu kami, yang biasa dipanggil Popo, serta pekerjaan dan kehidupan sehari-hari di sini. Anda dapat membangun hubungan dengan beliau dengan cara Anda sendiri.</p></div></main>
+<noscript><p class="wrap">Aktifkan JavaScript untuk membaca seluruh cerita, mengganti bahasa, dan menggunakan tombol Dengarkan.</p></noscript>
 
 <script>
 const ICON = {
@@ -140,12 +148,16 @@ const T = {
   brand:"Bersama Popo", listen:"Dengarkan", stop:"Berhenti",
   noVoice:"Suara bahasa Indonesia belum tersedia di ponsel ini. Silakan baca teksnya.",
   eyebrow:"Lowongan perawat lansia · Hong Kong",
+  title:"Bersama Popo — Kenali pekerjaan dan kehidupan di sini",
   photoCap:"Ini Lis dari Indonesia, yang sudah enam tahun tinggal bersama dan merawat ibu kami, Popo. Di sini mereka merayakan ulang tahun Lis bersama.", photoAlt:"Lis dan Popo tersenyum bersama di depan kue ulang tahun Lis",
-  h1a:"Lis akan pulang.", h1b:"Popo butuh teman baru.",
-  lede:["Dengarkan cerita Lis.","Lis sudah enam tahun merawat ibu kami, yang biasa dipanggil Popo. Sekarang Lis akan pulang untuk menikah. Inilah ceritanya tentang bekerja dan tinggal di sini, dengan kata-katanya sendiri."],
+  h1a:"Menemani Popo.", h1b:"Dengan dukungan kami.",
+  lede:["Kenali Popo, kenali kehidupan di sini.","Kenali ibu kami, yang biasa dipanggil Popo, serta pekerjaan dan kehidupan sehari-hari di sini. Anda akan belajar kebiasaan Popo bersama kami dan membangun hubungan dengan beliau dengan cara Anda sendiri."],
+  testimonialTitle:"Pengalaman bekerja di sini, dari Lis.",
+  testimonialIntro:"Lis telah tinggal dan merawat Popo selama enam tahun. Ia akan pulang untuk menikah. Kata-katanya menceritakan dukungan yang ia terima saat bekerja di rumah kami.",
+  moreQuote:"Baca pesan Lis yang lebih panjang",
   quote:LIS_ORIGINAL, origLabel:null,
-  note:"Kata-kata Lis sendiri tentang perasaannya setelah enam tahun tinggal bersama kami.",
-  after:["Cerita Anda akan berbeda.","Kata-kata Lis menggambarkan pengalamannya, bukan janji bahwa setiap hari akan mudah. Anda akan mengenal Popo dengan cara Anda sendiri. Sebelum Anda memutuskan, kami ingin memperkenalkan Popo serta menjelaskan pekerjaan dan kehidupan sehari-hari di sini."],
+  note:"Kata-kata Lis sendiri; ejaan aslinya tetap dipertahankan.",
+  after:["Kenali Popo dengan cara Anda sendiri.","Anda tidak harus menjadi seperti Lis. Ada waktu untuk belajar kebiasaan Popo dan saling mengenal, dengan dukungan kami. Pengalaman, kepribadian, dan perhatian yang Anda bawa juga kami hargai. Cerita Lis adalah pengalamannya, bukan janji bahwa setiap hari akan mudah."],
   photos:{memoryCap:"Popo (kanan) semasa muda, ketika bekerja sebagai pekerja rumah tangga di Hong Kong, bersama majikannya.", memoryAlt:"Foto lama hitam-putih: Popo muda di sebelah kanan, berdiri bersama majikannya", memory:"Kenangan dari hidup Popo",
    congeeCap:"Bubur pagi Popo: ikan cincang, jahe, selada dan merica putih yang banyak.", congeeAlt:"Popo menikmati semangkuk bubur hangat di meja makan",
    bowlCap:"Kami makan dan bercanda bersama, di rumah atau di restoran.", bowlAlt:"Popo dan perawatnya makan siang bersama di restoran",
@@ -176,7 +188,7 @@ const T = {
    {h:"Ada hari yang sulit. Kita hadapi bersama.", q:[[0,"mood"],[1,"sick"]], sub:"Kesabaran Anda perlu disertai keterlibatan dan dukungan dari kami.", cls:"warm", p:[
     ["Bagi Popo, kebingungan itu terasa nyata.","Popo mungkin bertanya berulang kali, lupa sudah makan, mencari suami atau rumah lamanya, mencurigai ada barang yang hilang, menolak bantuan atau ingin keluar. Menjelang malam, saat hujan atau cuaca mendung, Popo bisa lebih gelisah. Kadang kata-katanya menyakitkan. Memahami demensia bukan berarti Anda harus memendam perasaan saat kesulitan."],
     ["Beri tahu saat Anda membutuhkan kami.","Kami akan mengajarkan rutinitas Popo, memberikan panduan serta mengenalkan kontak keluarga utama dan cadangan. Lis akan membantu serah terima jika tersedia. Anda akan belajar kapan perlu meminta bantuan keluarga dan kapan bantuan darurat diperlukan. Ceritakan jika Anda khawatir, lelah atau merasa terluka agar kita dapat mencari dukungan yang dibutuhkan."]]},
-   {h:"Sebelum Anda menerima, kami juga ingin mendengar.", q:[[1,"thanks"]], sub:"Agensi akan mengatur pertemuan. Kami ingin mendengar pertanyaan Anda, bukan hanya pengalaman Anda.", cls:"close", p:[
+   {h:"Sebelum Anda menerima, kami juga ingin mendengar.", sub:"Agensi akan mengatur pertemuan. Kami ingin mendengar pertanyaan Anda, bukan hanya pengalaman Anda.", cls:"close", p:[
     ["Istirahat dan pilihan kerja dibicarakan dengan jelas.","Hari istirahat, hari libur, siapa yang mendampingi Popo saat Anda libur dan ketentuan kontrak kerja akan dijelaskan dan dibicarakan sebelum Anda menerima pekerjaan ini. Jika Anda memilihnya, bekerja pada hari Minggu dengan bayaran tambahan dapat disepakati bersama. Dianggap bagian dari keluarga tidak berarti Anda wajib bekerja pada hari Minggu."],
     ["Langkah berikutnya: ngobrol dan saling mengenal.","Agensi membagikan halaman ini kepada calon pendamping dan mengatur pertemuan dengan kami. Jika Anda tertarik bertemu, beri tahu agensi yang mengurus pekerjaan ini. Bawa pertanyaan Anda dan ceritakan pengalaman perawatan, kemampuan bahasa Kanton serta hal-hal yang masih perlu Anda pelajari atau bicarakan. Kami akan membantu Anda mempelajari ungkapan yang biasa digunakan bersama Popo. Kami juga ingin tahu apa yang Anda butuhkan agar bisa bekerja dan tinggal dengan nyaman di sini."]]}
   ]},
@@ -184,13 +196,17 @@ const T = {
   brand:"With Popo", listen:"Listen", stop:"Stop",
   noVoice:"No English voice is available on this phone. Please read the text.",
   eyebrow:"Live-in elderly care · Hong Kong",
+  title:"With Popo — Discover the work and life in our home",
   photoCap:"This is Lis, our helper from Indonesia, who has lived with and cared for our mother, Popo, for six years. Here they celebrate Lis’s birthday together.", photoAlt:"Lis and Popo smiling together behind Lis’s birthday cake",
-  h1a:"Lis is going home.", h1b:"Popo needs a new friend.",
-  lede:["Hear it from Lis.","Lis has cared for our mother, whom everyone calls Popo, for six years. She is going home to marry; these are her own words about working and living here."],
+  h1a:"Care for Popo.", h1b:"With our support.",
+  lede:["Meet Popo and picture life here.","Meet our mother, whom everyone calls Popo, and learn what working and living here would mean for you. With our support, you will learn her routines and build your own relationship with her."],
+  testimonialTitle:"What working here has been like, in Lis’s words.",
+  testimonialIntro:"Lis has lived with and cared for Popo for six years and is going home to marry. Her words describe the support she has received while working in our home.",
+  moreQuote:"Read Lis’s longer message",
   quote:"I have worked with you for six years, and I have been very happy working here, but I have to go home to get married. I think of Popo as my own grandmother, and I love her very much. Popo is kind and caring towards me, and I often joke with her too. Sir and Madam have been very kind to me and my family. It is honestly hard to leave Popo. When I go home, I will definitely miss Popo. I also hope that whoever replaces me will be kind to Popo and patient in caring for her.",
   origLabel:"Lis wrote this in Indonesian. Her original words:",
-  note:"Lis’s own words about her feelings after living with us for six years.",
-  after:["Your relationship will be your own.","Lis’s words tell you about her experience, not a promise that every day is easy. Here is the person you would care for, and what working and living here would mean for you."],
+  note:"Lis’s own words; the original Indonesian spelling is preserved.",
+  after:["Your relationship will be your own.","We do not expect you to be exactly like Lis. You will have time to learn Popo’s routines and get to know each other, with our support. We value the experience, personality and care you bring. Lis’s words describe her experience, not a promise that every day will be easy."],
   photos:{memoryCap:"Popo (right) as a young domestic helper in Hong Kong, with her employer.", memoryAlt:"Old black-and-white photo: young Popo on the right, standing beside her employer", memory:"A memory from Popo’s life",
    congeeCap:"Popo’s morning congee: minced fish, ginger, Chinese lettuce and plenty of white pepper.", congeeAlt:"Popo enjoying a warm bowl of congee at the table",
    bowlCap:"We dine and joke together, at home or at restaurants.", bowlAlt:"Popo and her helper having lunch together at a restaurant",
@@ -221,7 +237,7 @@ const T = {
    {h:"Difficult days happen. We work them out together.", q:[[0,"mood"],[1,"sick"]], sub:"Patience from you. Involvement and support from us.", cls:"warm", p:[
     ["Confusion can feel very real to her.","Popo may repeat questions, forget meals, look for her husband or former home, suspect missing things, refuse help or want to leave. Dusk or gloomy weather can unsettle her, and sometimes her words are hurtful. Understanding dementia does not mean keeping your own distress to yourself."],
     ["Let us know when you need us.","We teach her routines, provide guidance and introduce main and backup family contacts; Lis helps with handover if available. You will learn when family help or emergency help is needed. Tell us when you feel worried, tired or hurt so we can work out the support needed."]]},
-   {h:"Before you say yes, let us listen too.", q:[[1,"thanks"]], sub:"The agency will arrange the meeting; we want to hear your questions as well as your experience.", cls:"close", p:[
+   {h:"Before you say yes, let us listen too.", sub:"The agency will arrange the meeting; we want to hear your questions as well as your experience.", cls:"close", p:[
     ["Rest and choices stay clear.","Rest days, holidays, care cover and employment terms will be explained before acceptance. Sunday work with extra pay is available by mutual agreement if you choose it. Being treated as family never makes it an obligation."],
     ["The next step is a conversation.","If you would like to meet us, let the agency arranging this job know; they will organise the meeting. Tell us about your care experience, Cantonese and anything you need to learn or discuss. We will help with familiar phrases, and want to know what would make working and living here comfortable for you."]]}
   ]}
@@ -235,24 +251,34 @@ const listenBtn = (key, t) => `<button type="button" class="listen" id="listen-$
 const lisQuote = (k, t) => `<figure class="lisq"><img class="ava" src="${AVA}" alt="Lis" width="80" height="80"><div class="bubble"><blockquote lang="${lang}">${esc(LQ[k][lang]).replace(/\n/g,"<br>")}</blockquote><figcaption>Lis</figcaption>${lang === "en" ? `<p class="qorig" lang="id">${esc(LQ[k].id).replace(/\n/g,"<br>")}</p>` : ""}</div></figure>`;
 const photo = (k, t) => REAL[k] ? `<figure class="hero-photo ch-photo"><img src="${REAL[k]}" alt="${esc(t.photos[k+"Alt"])}" width="${DIM[k][0]}" height="${DIM[k][1]}"><figcaption>${esc(t.photos[k+"Cap"])}</figcaption></figure>` : `<div class="photo" role="img" aria-label="${esc(t.photos[k])}"><div>${ICON[k]}<span>${esc(t.photos[k])}</span></div></div>`;
 
-function render(){
-  const t = T[lang];
-  document.documentElement.lang = lang;
-  document.getElementById("brand").textContent = t.brand;
-  for (const b of document.querySelectorAll(".lang button")) b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
-  let h = `<div class="wrap hero">
-    <p class="eyebrow">${t.eyebrow}</p>
-    <h1>${t.h1a}<span class="soft">${t.h1b}</span></h1>
-    <figure class="hero-photo"><img src="${PHOTO_LIS}" alt="${t.photoAlt}" width="860" height="1199"><figcaption>${t.photoCap}</figcaption></figure>
-    <p class="lede"><strong>${t.lede[0]}</strong> ${t.lede[1]}</p>
+function testimonial(t){
+  return `<section class="ch testimonial" aria-labelledby="h-testimonial"><div class="wrap">
+    <h2 id="h-testimonial">${t.testimonialTitle}</h2>
+    <p class="sub">${t.testimonialIntro}</p>
+    <figure class="hero-photo testimonial-photo"><img src="${PHOTO_LIS}" alt="${t.photoAlt}" width="860" height="1199"><figcaption>${t.photoCap}</figcaption></figure>
     <figure class="letter" style="margin-inline:0">
-      <blockquote lang="${t.origLabel ? "en" : "id"}">${esc(t.quote)}</blockquote>
+      <blockquote lang="${lang}">${esc(t.quote)}</blockquote>
       <figcaption class="sig">Lis</figcaption>
       ${t.origLabel ? `<div class="orig">${t.origLabel}<p lang="id">${esc(LIS_ORIGINAL)}</p></div>` : ""}
     </figure>
     <p class="note">${t.note}</p>
     ${listenBtn("lis", t)}
-    <p class="lede" style="margin-top:26px"><strong>${t.after[0]}</strong> ${t.after[1]}</p>
+    <div class="paras"><div class="para" id="your-place"><p class="lede"><strong>${t.after[0]}</strong>${t.after[1]}</p>${listenBtn("welcome", t)}</div></div>
+    <details class="quote-more"><summary>${t.moreQuote}</summary>${lisQuote("thanks", t)}${listenBtn("thanks", t)}</details>
+  </div></section>`;
+}
+
+function render(){
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.title = t.title;
+  document.getElementById("brand").textContent = t.brand;
+  for (const b of document.querySelectorAll(".lang button")) b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+  let h = `<div class="wrap hero">
+    <p class="eyebrow">${t.eyebrow}</p>
+    <h1>${t.h1a}<span class="soft">${t.h1b}</span></h1>
+    <p class="lede"><strong>${t.lede[0]}</strong> ${t.lede[1]}</p>
+    ${listenBtn("intro", t)}
   </div>`;
   t.ch.forEach((c, i) => {
     h += `<section class="ch ${c.cls||""}" aria-labelledby="h-${i}"><div class="wrap">
@@ -263,6 +289,7 @@ function render(){
       <div class="paras">${c.p.map((p, j) => `<p class="para"><strong>${p[0]}</strong>${p[1]}</p>` + (c.q||[]).filter(q => q[0] === j).map(q => lisQuote(q[1], t)).join("")).join("")}</div>
       ${c.photo2 ? photo(c.photo2, t) : ""}
     </div></section>`;
+    if (i === 0) h += testimonial(t);
   });
   h += `<footer><div class="wrap"><p>${t.footer[0]}</p><p>${t.footer[1]}</p><span class="draft">${t.draft}</span></div></footer>`;
   document.getElementById("page").innerHTML = h;
@@ -273,7 +300,10 @@ const synth = window.speechSynthesis;
 let playing = null;
 function textFor(key){
   const t = T[lang];
-  if (key === "lis") return [t.lede[0], t.lede[1], t.quote, "Lis."].join(" ");
+  if (key === "intro") return [t.h1a, t.h1b, ...t.lede].join(" ");
+  if (key === "lis") return [t.testimonialTitle, t.testimonialIntro, t.quote, "Lis."].join(" ");
+  if (key === "welcome") return t.after.join(" ");
+  if (key === "thanks") return [t.moreQuote, LQ.thanks[lang], "Lis."].join(" ");
   const c = t.ch[key];
   return [c.h, c.sub, ...c.p.map((p, j) => p[0] + " " + p[1] + " " + (c.q||[]).filter(q => q[0] === j).map(q => LQ[q[1]][lang] + " Lis.").join(" "))].join(" ");
 }
@@ -290,7 +320,7 @@ function speak(key){
   const hint = document.getElementById("hint-" + key);
   if (!synth){ hint.hidden = false; return; }
   const voice = pickVoice();
-  if (!voice && synth.getVoices().length) hint.hidden = false;
+  if (!voice){ stopAll(); hint.hidden = false; return; }
   stopAll();
   const parts = textFor(key).match(/[^.!?;]+[.!?;]*/g) || [];
   playing = key; setPressed(key, true);
@@ -312,7 +342,7 @@ document.addEventListener("click", e => {
     render(); return;
   }
   const b = e.target.closest(".listen");
-  if (b){ const key = b.dataset.key === "lis" ? "lis" : Number(b.dataset.key); if (playing === key) stopAll(); else speak(key); }
+  if (b){ const key = /^\d+$/.test(b.dataset.key) ? Number(b.dataset.key) : b.dataset.key; if (playing === key) stopAll(); else speak(key); }
 });
 
 render();
